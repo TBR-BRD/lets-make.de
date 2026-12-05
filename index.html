@@ -228,6 +228,18 @@ section.cat h2{font-size:26px;margin:0 0 20px;letter-spacing:-.01em}
 @media (min-width:760px){.about{grid-template-columns:1fr 1fr}}
 .about h2{margin:0 0 8px;font-size:22px}
 .about p{margin:0;color:var(--muted)}
+.support{margin:64px 0 0;padding:36px 28px;background:var(--paper);border:1px solid var(--line);border-radius:18px;scroll-margin-top:70px}
+.support h2{margin:0 0 8px;font-size:26px;letter-spacing:-.01em}
+.support p{margin:0 0 20px;color:var(--muted);max-width:640px}
+.amounts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:640px}
+@media (min-width:560px){.amounts{grid-template-columns:repeat(4,1fr)}}
+.amounts a{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;text-decoration:none;padding:16px 10px;border-radius:12px;border:1px solid var(--line);background:var(--bg);transition:border-color .15s,transform .15s}
+.amounts a:hover{border-color:var(--accent);transform:translateY(-2px)}
+.amounts .sum{font-size:24px;font-weight:800;letter-spacing:-.02em}
+.amounts .what{font-size:13px;color:var(--muted)}
+.amounts a.free .sum{font-size:18px;line-height:1.55}
+.support .pay{margin:18px 0 0;font-size:13px}
+.support .pay a{color:var(--accent)}
 footer{padding:24px 0 40px;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
 footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
 footer nav{display:flex;gap:16px}
@@ -242,7 +254,7 @@ footer nav{display:flex;gap:16px}
     <p class="lead">Ich baue praktische Dinge rund um <strong>Home Assistant</strong>, <strong>Solarstrom</strong>, <strong>Internetradio</strong> und kleine Bastelprojekte mit <strong>ESP32</strong> und <strong>Raspberry Pi</strong>. Alle 22 Projekte sind frei auf GitHub – zum Nachbauen, Anpassen und Verbessern.</p>
     <div class="hero-links">
       <a class="btn" href="https://github.com/TBR-BRD">Alle Projekte auf GitHub</a>
-      <a class="btn ghost" href="https://www.buymeacoffee.com/thoralf.brandt">☕ Einen Kaffee spendieren</a>
+      <a class="btn ghost" href="#unterstuetzen">☕ Projekte unterstützen</a>
     </div>
     <p class="en" lang="en"><strong>In English:</strong> Open-source maker projects around Home Assistant, solar power, internet radio, ESP32 and Raspberry Pi. All projects are documented in English on GitHub.</p>
   </div>
@@ -253,7 +265,7 @@ footer nav{display:flex;gap:16px}
   </div>
 </header>
 
-<nav class="cats" aria-label="Kategorien"><div class="wrap"><a href="#radio">Radio & Musik</a><a href="#energie">Energie & Photovoltaik</a><a href="#ha">Home Assistant</a><a href="#ideen">Prototypen & Ideen</a></div></nav>
+<nav class="cats" aria-label="Kategorien"><div class="wrap"><a href="#radio">Radio & Musik</a><a href="#energie">Energie & Photovoltaik</a><a href="#ha">Home Assistant</a><a href="#ideen">Prototypen & Ideen</a><a href="#unterstuetzen">☕ Unterstützen</a></div></nav>
 
 <main class="wrap">
 <section class="cat" id="radio"><h2><span aria-hidden="true">📻</span> Radio & Musik</h2><div class="grid"><article class="card" id="music-browser" data-cat="radio">
@@ -454,6 +466,19 @@ footer nav{display:flex;gap:16px}
     <div class="links"><a class="btn" href="https://github.com/TBR-BRD/magnetfeld-messung-iphone">Auf GitHub ansehen</a><a class="btn ghost" href="https://tbr-brd.github.io/magnetfeld-messung-iphone/">Im Browser ausprobieren</a></div>
   </div>
 </article></div></section>
+
+  <!-- Unterstützen: die vier Stripe-Payment-Links unten eintragen (siehe README.md) -->
+  <section class="support" id="unterstuetzen">
+    <h2><span aria-hidden="true">☕</span> Projekte unterstützen</h2>
+    <p>Alle Projekte sind kostenlos und bleiben es. Wenn dir eines geholfen hat, freue ich mich über einen kleinen Beitrag für Hardware, Kaffee und lange Bastelabende. Bezahlen kannst du mit Apple Pay, Google Pay oder Karte.</p>
+    <div class="amounts">
+      <a href="https://buy.stripe.com/LINK_3_EURO"><span class="sum">3 €</span><span class="what">ein Kaffee</span></a>
+      <a href="https://buy.stripe.com/LINK_5_EURO"><span class="sum">5 €</span><span class="what">zwei Kaffee</span></a>
+      <a href="https://buy.stripe.com/LINK_10_EURO"><span class="sum">10 €</span><span class="what">ein Sensor</span></a>
+      <a class="free" href="https://buy.stripe.com/LINK_FREIER_BETRAG"><span class="sum">Eigener Betrag</span><span class="what">du entscheidest</span></a>
+    </div>
+    <p class="pay">Die Zahlung läuft sicher über Stripe. Lieber anders? Das geht auch über <a href="https://www.buymeacoffee.com/thoralf.brandt">Buy Me a Coffee</a>.</p>
+  </section>
 
   <section class="about">
     <div>
