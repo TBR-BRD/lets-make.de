@@ -18,14 +18,16 @@ Die Startseite hat einen Abschnitt **„Projekte unterstützen“** (`index.html
    - ein Link mit **„Kunden wählen den Preis selbst“** (Vorschlag z. B. 5 €, Minimum 1 €)
 2. Bei jedem Link unter *Nach der Zahlung* → *Nicht die Stripe-Bestätigungsseite anzeigen* → Weiterleitung auf `https://www.lets-make.de/danke.html` eintragen.
 3. Unter *Einstellungen → Zahlungsmethoden* prüfen, dass **Apple Pay** und **Google Pay** aktiv sind.
-4. In `index.html` die Platzhalter ersetzen:
+4. Die Links in `index.html` eintragen. Aktuell verwendet:
 
-   | Platzhalter | Betrag |
+   | Betrag | Stripe Payment Link |
    |---|---|
-   | `https://buy.stripe.com/LINK_3_EURO` | 3 € |
-   | `https://buy.stripe.com/LINK_5_EURO` | 5 € |
-   | `https://buy.stripe.com/LINK_10_EURO` | 10 € |
-   | `https://buy.stripe.com/LINK_FREIER_BETRAG` | eigener Betrag |
+   | 3 € | https://buy.stripe.com/9B65kw78r0EMcNqf8gd7q00 |
+   | 5 € | https://buy.stripe.com/4gM3co50jdry28Me4cd7q01 |
+   | 10 € | https://buy.stripe.com/9B68wIakD9bi4gU5xGd7q02 |
+   | eigener Betrag | https://buy.stripe.com/14A7sE50jdry3cQ9NWd7q03 |
+
+   Wichtig: Das Stripe-Konto für diese Links ist ein **eigenes Konto**, nicht das Buy-Me-a-Coffee-Konto, das bei der Stripe-Anmeldung ebenfalls zur Auswahl steht.
 
 ### Hinweise
 
